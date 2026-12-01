@@ -4190,5 +4190,31 @@
       "voting_acc": 0.4921,
       "xgb_acc": 0.4748
     }
+  },
+  {
+    "timestamp": "2026-11-26T11:27:53.207283",
+    "results": {
+      "n_samples": 5191,
+      "n_features_sel": 24,
+      "baseline": 0.434,
+      "best_classifier": "XGBoost",
+      "best_f1_score": 0.4457,
+      "draw_threshold": 0.39,
+      "voting_acc": 0.4964,
+      "xgb_acc": 0.4777
+    }
+  },
+  {
+    "timestamp": "2026-12-01T10:00:46.127448",
+    "results": {
+      "n_samples": 5274,
+      "n_features_sel": 24,
+      "baseline": 0.4323,
+      "best_classifier": "XGBoost",
+      "best_f1_score": 0.4417,
+      "draw_threshold": 0.39,
+      "voting_acc": 0.4965,
+      "xgb_acc": 0.4762
+    }
   }
 ]

@@ -14,6 +14,30 @@ import os
 import sys
 import traceback
 from datetime import date
+from datetime import datetime
+
+class TeeLogger:
+    """Zapisuje výstup zároveň do konzole i do logovacího souboru."""
+    def __init__(self, log_dir: str, tag: str = "run"):
+        os.makedirs(log_dir, exist_ok=True)
+        timestamp = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
+        self.log_path = os.path.join(log_dir, f"{timestamp}_{tag}.log")
+        self.terminal = sys.stdout
+        self.log_file = open(self.log_path, "a", encoding="utf-8")
+
+    def write(self, message):
+        self.terminal.write(message)
+        self.log_file.write(message)
+        self.log_file.flush()
+
+    def flush(self):
+        self.terminal.flush()
+        self.log_file.flush()
+
+    def close(self):
+        sys.stdout = self.terminal
+        self.log_file.close()
+
 from sqlalchemy import text
 
 # Zajištění správné cesty pro importy
@@ -337,6 +361,10 @@ class FootballAgent:
 
 
 if __name__ == "__main__":
+    logs_folder = os.path.abspath(os.path.join(os.path.dirname(__file__), '../logs'))
+    logger = TeeLogger(logs_folder, tag="agent")
+    sys.stdout = logger
+
     agent = FootballAgent(headless=False)
 
     try:
@@ -376,3 +404,5 @@ if __name__ == "__main__":
     finally:
         print("\n[ÚKLID] Zavírám všechny prohlížeče...")
         agent.close_all_browsers()
+        print(f"📝 Kompletní log uložen do: {logger.log_path}")
+        logger.close()

@@ -16,6 +16,9 @@ Thumbs.db
 # 4. Dočasné SHAP grafy (generují se znovu při každé analýze)
 models/shap_reports/*.png
 
+# 5. Logování nebudeme také ukládat
+logs/
+
 # POZNÁMKA K MODELŮM:
 # Pokud CHCEŠ do Gitu ukládat natrénované modely (.pkl),
 # ujisti se, že pod tímto řádkem NENÍ napsáno 'models/' ani '*.pkl'!

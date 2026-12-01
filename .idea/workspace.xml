@@ -5,15 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5be190c3-e2de-4cd4-998b-04133b9cf4b1" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ai_agent/__init__.py" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/ai_agent/agent_core.py" beforeDir="false" afterPath="$PROJECT_DIR$/ai_agent/agent_core.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ai_agent/fix/update_db_schema.py" beforeDir="false" afterPath="$PROJECT_DIR$/ai_agent/fix/update_db_schema.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ai_agent/tools/livesport_odds_scraper.py" beforeDir="false" afterPath="$PROJECT_DIR$/ai_agent/tools/livesport_odds_scraper.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ai_agent/tools/prediction_generator.py" beforeDir="false" afterPath="$PROJECT_DIR$/ai_agent/tools/prediction_generator.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ai_agent/tools/strategy_backtester.py" beforeDir="false" afterPath="$PROJECT_DIR$/ai_agent/tools/strategy_backtester.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/models/best_classifier.pkl" beforeDir="false" afterPath="$PROJECT_DIR$/models/best_classifier.pkl" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/models/draw_threshold.pkl" beforeDir="false" afterPath="$PROJECT_DIR$/models/draw_threshold.pkl" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/models/feature_cols.pkl" beforeDir="false" afterPath="$PROJECT_DIR$/models/feature_cols.pkl" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/models/market_value_scaler.pkl" beforeDir="false" afterPath="$PROJECT_DIR$/models/market_value_scaler.pkl" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/models/poisson_away_goals.pkl" beforeDir="false" afterPath="$PROJECT_DIR$/models/poisson_away_goals.pkl" afterDir="false" />
@@ -47,60 +42,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000054920808" />
-      <entry key="S2" value="1.008608633717786" />
-      <entry key="S5" value="1.1492703983843238" />
-      <entry key="S10" value="1.38635527482831" />
-      <entry key="S30" value="1.728494073634377" />
-      <entry key="S60" value="1.8661870962311315" />
-      <entry key="M2" value="2.038763541823056" />
-      <entry key="M5" value="2.545927613106726" />
-      <entry key="M10" value="4.0715507660090235" />
-      <entry key="M15" value="6.1840217919926115" />
-      <entry key="M30" value="14.357268911513243" />
-      <entry key="H1" value="32.837877346978885" />
-      <entry key="H2" value="57.194525618972804" />
-      <entry key="H4" value="77.89909312013306" />
-      <entry key="D1" value="102.16196733252475" />
-      <entry key="W1" value="107.14322668547835" />
+      <entry key="MS500" value="1.0000126779380019" />
+      <entry key="S2" value="1.128348642785072" />
+      <entry key="S5" value="2.340142816697014" />
+      <entry key="S10" value="6.22895490419875" />
+      <entry key="S30" value="23.523301275465297" />
+      <entry key="S60" value="37.048259956798375" />
+      <entry key="M2" value="47.81079462806943" />
+      <entry key="M5" value="56.6550152432702" />
+      <entry key="M10" value="61.3012997736792" />
+      <entry key="M15" value="64.4550010137323" />
+      <entry key="M30" value="73.61344647007247" />
+      <entry key="H1" value="92.54729485444774" />
+      <entry key="H2" value="117.27345609196585" />
+      <entry key="H4" value="138.32113767113492" />
+      <entry key="D1" value="163.04267140372798" />
+      <entry key="W1" value="168.12551010439688" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="3.0972331427473134E-42" />
-      <entry key="MS500" value="5.021380572243578E-9" />
-      <entry key="S2" value="0.010751344606240927" />
-      <entry key="S5" value="0.2365937763538142" />
-      <entry key="S10" value="0.6824118532987629" />
-      <entry key="S30" value="1.3950383266739206" />
-      <entry key="S60" value="1.6700310112712622" />
-      <entry key="M2" value="1.8380592356738856" />
-      <entry key="M5" value="2.175055063226336" />
-      <entry key="M10" value="2.6656608684244985" />
-      <entry key="M15" value="2.972138361264436" />
-      <entry key="M30" value="3.436677348706919" />
-      <entry key="H1" value="3.8691810726721645" />
-      <entry key="H2" value="4.272109280214107" />
-      <entry key="H4" value="4.578147763811651" />
-      <entry key="D1" value="4.919535958405966" />
-      <entry key="W1" value="4.988223005387824" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.7423696310166984E-79" />
+      <entry key="S2" value="2.6094084894252477E-20" />
+      <entry key="S5" value="2.128310716131243E-8" />
+      <entry key="S10" value="2.0467387857870038E-4" />
+      <entry key="S30" value="0.09338090788054922" />
+      <entry key="S60" value="0.43207636641349123" />
+      <entry key="M2" value="0.9349265468280568" />
+      <entry key="M5" value="1.6597300273557707" />
+      <entry key="M10" value="2.3285656908663954" />
+      <entry key="M15" value="2.715968664241873" />
+      <entry key="M30" value="3.2852364017189823" />
+      <entry key="H1" value="3.782970786781285" />
+      <entry key="H2" value="4.22424715107705" />
+      <entry key="H4" value="4.552430130093979" />
+      <entry key="D1" value="4.914919245021872" />
+      <entry key="W1" value="4.987553997357729" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="8.093949443916732E-42" />
-      <entry key="MS500" value="1.0740177069273383E-8" />
-      <entry key="S2" value="0.021580048641983915" />
-      <entry key="S5" value="0.4571443200422859" />
-      <entry key="S10" value="1.3262674491702293" />
-      <entry key="S30" value="2.754973811636686" />
-      <entry key="S60" value="3.329919032426786" />
-      <entry key="M2" value="3.7664610666985614" />
-      <entry key="M5" value="4.672352170258534" />
-      <entry key="M10" value="6.710244662828078" />
-      <entry key="M15" value="9.137083531728425" />
-      <entry key="M30" value="17.783488097298104" />
-      <entry key="H1" value="36.70127430494926" />
-      <entry key="H2" value="61.46343706882372" />
-      <entry key="H4" value="82.47551791271141" />
-      <entry key="D1" value="107.08119231755396" />
-      <entry key="W1" value="112.13140457217102" />
+      <entry key="MS100" value="0.26425451014034507" />
+      <entry key="MS500" value="0.7663225551556527" />
+      <entry key="S2" value="1.063716785137185" />
+      <entry key="S5" value="2.312628694107568" />
+      <entry key="S10" value="6.21314938873319" />
+      <entry key="S30" value="23.584039819750757" />
+      <entry key="S60" value="37.42181197421878" />
+      <entry key="M2" value="48.686501923046066" />
+      <entry key="M5" value="58.27623079581633" />
+      <entry key="M10" value="63.60557139084564" />
+      <entry key="M15" value="67.15303759589654" />
+      <entry key="M30" value="76.88843151266634" />
+      <entry key="H1" value="96.32448230361688" />
+      <entry key="H2" value="121.49447691651973" />
+      <entry key="H4" value="142.87182227883739" />
+      <entry key="D1" value="167.95727458599742" />
+      <entry key="W1" value="173.11301822013215" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -378,7 +373,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
       </set>
     </attachedChunks>
   </component>
