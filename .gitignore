@@ -1,5 +1,7 @@
 # 1. Citlivé údaje (NIKDY neukládat do Gitu!)
 .env
+.env.*
+!.env.example
 
 # 2. Virtuální prostředí a mezipaměť Pythonu
 .venv/

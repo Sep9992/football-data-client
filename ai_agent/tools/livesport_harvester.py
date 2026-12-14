@@ -13,6 +13,7 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 import sys
 import os
+import winreg
 
 # Dynamicky přidá kořenovou složku projektu do systémové cesty
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '../../')))
@@ -39,6 +40,20 @@ class LivesportHarvester:
             "JL": {"url_base": "https://www.livesport.cz/fotbal/belgie/jupiler-pro-league", "start_month": 8},
         }
 
+    def _chrome_major(self) -> int | None:
+        """Hlavní verze nainstalovaného Chromu z registrů (Windows)."""
+        for hive, path in (
+                (winreg.HKEY_CURRENT_USER, r"Software\Google\Chrome\BLBeacon"),
+                (winreg.HKEY_LOCAL_MACHINE, r"SOFTWARE\Google\Chrome\BLBeacon"),
+                (winreg.HKEY_LOCAL_MACHINE, r"SOFTWARE\WOW6432Node\Google\Chrome\BLBeacon"),
+        ):
+            try:
+                with winreg.OpenKey(hive, path) as key:
+                    return int(winreg.QueryValueEx(key, "version")[0].split(".")[0])
+            except OSError:
+                continue
+        return None
+
     def start_browser(self):
         """Spustí Chrome pro agenta."""
         if self.driver is not None:
@@ -50,12 +65,17 @@ class LivesportHarvester:
         options.add_argument('--disable-blink-features=AutomationControlled')
 
         if self.headless:
-            options.add_argument('--headless')
+            options.add_argument('--headless=new')
 
         try:
-            self.driver = uc.Chrome(options=options, use_subprocess=True)
+            self.driver = uc.Chrome(
+                options=options,
+                use_subprocess=True,
+                version_main=self._chrome_major(),  # None = původní chování
+            )
         except Exception as e:
-            raise RuntimeError(f"Nepodařilo se spustit Chrome: {e}")
+            self.driver = None
+            raise RuntimeError(f"Nepodařilo se spustit Chrome: {e}") from e
 
     def close_browser(self):
         """Ukončí prohlížeč a vyčistí paměť."""

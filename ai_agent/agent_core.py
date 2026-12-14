@@ -13,6 +13,7 @@ UPGRADE:
 import os
 import sys
 import traceback
+from ai_agent import chrome_autoversion
 from datetime import date
 from datetime import datetime
 
@@ -369,33 +370,33 @@ if __name__ == "__main__":
 
     try:
         # --- NULTÁ FÁZE: SAMOOPRAVA DATABÁZE ---
-        # agent.auto_fix_database()
+        agent.auto_fix_database()
 
         # --- FÁZE 1: SBĚR DAT A FEATURE ENGINEERING ---
         # 1. Stáhne odehrané výsledky, detailní statistiky a budoucí zápasy
-        # agent.update_all_leagues()
+        agent.update_all_leagues()
 
         # 2. Vyčistí případné duplicity po stahování a stáhne čerstvé kurzy
-        # agent.auto_fix_database()
-        # agent.fetch_live_odds()
+        agent.auto_fix_database()
+        agent.fetch_live_odds()
 
         # 3. Přepočítá formu týmů, obranné metriky a Ligovou DNA
-        # agent.prepare_datasets()
+        agent.prepare_datasets()
 
         # --- FÁZE 2: UČENÍ AI ---
         # 4. Přetrénuje modely na nejnovějším datasetu
-        # agent.retrain_models()
+        agent.retrain_models()
 
         # --- FÁZE 3: DIAGNOSTIKA A KONTROLA ---
         # 5. Zkontroluje integritu tabulek a připravenost modelů
-        # agent.debug_data()
-        # agent.debug_system()
+        agent.debug_data()
+        agent.debug_system()
 
         # 6. Otestuje ROI a výkonnost strategie po jednotlivých ligách
-        # agent.evaluate_strategy()
+        agent.evaluate_strategy()
 
         # 7. Analýza vlivu faktorů na nadcházející zápasy (SHAP)
-        # agent.analyze_features()
+        agent.analyze_features()
 
         # --- FÁZE 4: FINÁLNÍ VÝSTUP (Peníze) ---
         # 8. Výpočet a zobrazení finálních predikcí (Value Singles + AKO)

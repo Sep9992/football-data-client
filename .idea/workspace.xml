@@ -5,9 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5be190c3-e2de-4cd4-998b-04133b9cf4b1" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai_agent/chrome_autoversion.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ai_agent/agent_core.py" beforeDir="false" afterPath="$PROJECT_DIR$/ai_agent/agent_core.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ai_agent/tools/livesport_harvester.py" beforeDir="false" afterPath="$PROJECT_DIR$/ai_agent/tools/livesport_harvester.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/models/best_classifier.pkl" beforeDir="false" afterPath="$PROJECT_DIR$/models/best_classifier.pkl" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/models/feature_cols.pkl" beforeDir="false" afterPath="$PROJECT_DIR$/models/feature_cols.pkl" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/models/market_value_scaler.pkl" beforeDir="false" afterPath="$PROJECT_DIR$/models/market_value_scaler.pkl" afterDir="false" />
@@ -18,6 +20,7 @@
       <change beforePath="$PROJECT_DIR$/models/xgb_away_goals.pkl" beforeDir="false" afterPath="$PROJECT_DIR$/models/xgb_away_goals.pkl" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/models/xgb_classifier.pkl" beforeDir="false" afterPath="$PROJECT_DIR$/models/xgb_classifier.pkl" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/models/xgb_home_goals.pkl" beforeDir="false" afterPath="$PROJECT_DIR$/models/xgb_home_goals.pkl" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -41,61 +44,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000126779380019" />
-      <entry key="S2" value="1.128348642785072" />
-      <entry key="S5" value="2.340142816697014" />
-      <entry key="S10" value="6.22895490419875" />
-      <entry key="S30" value="23.523301275465297" />
-      <entry key="S60" value="37.048259956798375" />
-      <entry key="M2" value="47.81079462806943" />
-      <entry key="M5" value="56.6550152432702" />
-      <entry key="M10" value="61.3012997736792" />
-      <entry key="M15" value="64.4550010137323" />
-      <entry key="M30" value="73.61344647007247" />
-      <entry key="H1" value="92.54729485444774" />
-      <entry key="H2" value="117.27345609196585" />
-      <entry key="H4" value="138.32113767113492" />
-      <entry key="D1" value="163.04267140372798" />
-      <entry key="W1" value="168.12551010439688" />
+      <entry key="MS100" value="1.7334538762605365" />
+      <entry key="MS500" value="2.7343207678071977" />
+      <entry key="S2" value="7.027433342972712" />
+      <entry key="S5" value="11.02446518610414" />
+      <entry key="S10" value="16.08747071802044" />
+      <entry key="S30" value="34.826909922087744" />
+      <entry key="S60" value="53.477788478096834" />
+      <entry key="M2" value="70.88262126924263" />
+      <entry key="M5" value="86.40383314609747" />
+      <entry key="M10" value="93.90684170883303" />
+      <entry key="M15" value="98.08339274871273" />
+      <entry key="M30" value="108.28348306135665" />
+      <entry key="H1" value="127.73901508699849" />
+      <entry key="H2" value="152.7763875118825" />
+      <entry key="H4" value="174.0330979010754" />
+      <entry key="D1" value="198.98693284302513" />
+      <entry key="W1" value="204.11732035005247" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.7423696310166984E-79" />
-      <entry key="S2" value="2.6094084894252477E-20" />
-      <entry key="S5" value="2.128310716131243E-8" />
-      <entry key="S10" value="2.0467387857870038E-4" />
-      <entry key="S30" value="0.09338090788054922" />
-      <entry key="S60" value="0.43207636641349123" />
-      <entry key="M2" value="0.9349265468280568" />
-      <entry key="M5" value="1.6597300273557707" />
-      <entry key="M10" value="2.3285656908663954" />
-      <entry key="M15" value="2.715968664241873" />
-      <entry key="M30" value="3.2852364017189823" />
-      <entry key="H1" value="3.782970786781285" />
-      <entry key="H2" value="4.22424715107705" />
-      <entry key="H4" value="4.552430130093979" />
-      <entry key="D1" value="4.914919245021872" />
-      <entry key="W1" value="4.987553997357729" />
+      <entry key="MS500" value="7.512666140327364E-103" />
+      <entry key="S2" value="3.760153029972198E-26" />
+      <entry key="S5" value="9.806192432115718E-11" />
+      <entry key="S10" value="1.3892970366423877E-5" />
+      <entry key="S30" value="0.0380921648593235" />
+      <entry key="S60" value="0.27596200629434064" />
+      <entry key="M2" value="0.7471742260243569" />
+      <entry key="M5" value="1.5173829768846998" />
+      <entry key="M10" value="2.2264726900202914" />
+      <entry key="M15" value="2.635991509284176" />
+      <entry key="M30" value="3.236504777216128" />
+      <entry key="H1" value="3.75480857130605" />
+      <entry key="H2" value="4.208494135855906" />
+      <entry key="H4" value="4.543933765801019" />
+      <entry key="D1" value="4.913389239665984" />
+      <entry key="W1" value="4.987332165414713" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.26425451014034507" />
-      <entry key="MS500" value="0.7663225551556527" />
-      <entry key="S2" value="1.063716785137185" />
-      <entry key="S5" value="2.312628694107568" />
-      <entry key="S10" value="6.21314938873319" />
-      <entry key="S30" value="23.584039819750757" />
-      <entry key="S60" value="37.42181197421878" />
-      <entry key="M2" value="48.686501923046066" />
-      <entry key="M5" value="58.27623079581633" />
-      <entry key="M10" value="63.60557139084564" />
-      <entry key="M15" value="67.15303759589654" />
-      <entry key="M30" value="76.88843151266634" />
-      <entry key="H1" value="96.32448230361688" />
-      <entry key="H2" value="121.49447691651973" />
-      <entry key="H4" value="142.87182227883739" />
-      <entry key="D1" value="167.95727458599742" />
-      <entry key="W1" value="173.11301822013215" />
+      <entry key="MS100" value="1.4504024499496213" />
+      <entry key="MS500" value="2.666512088135737" />
+      <entry key="S2" value="7.005311582164772" />
+      <entry key="S5" value="11.013586344166068" />
+      <entry key="S10" value="16.079411096031183" />
+      <entry key="S30" value="34.847620873057984" />
+      <entry key="S60" value="53.71382008551457" />
+      <entry key="M2" value="71.58101859492801" />
+      <entry key="M5" value="87.88537568307437" />
+      <entry key="M10" value="96.10976200607753" />
+      <entry key="M15" value="100.70176255352239" />
+      <entry key="M30" value="111.50977868132935" />
+      <entry key="H1" value="131.48802818411193" />
+      <entry key="H2" value="156.9816396923465" />
+      <entry key="H4" value="178.57527555564602" />
+      <entry key="D1" value="203.90000380829284" />
+      <entry key="W1" value="209.1046063058247" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -112,6 +115,7 @@
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.adk_assistant.executor&quot;: &quot;Run&quot;,
     &quot;Python.agent_core.executor&quot;: &quot;Run&quot;,
     &quot;Python.debug_data.executor&quot;: &quot;Run&quot;,
     &quot;Python.debug_livesport_structure.executor&quot;: &quot;Run&quot;,
@@ -240,6 +244,30 @@
     </key>
   </component>
   <component name="RunManager" selected="Python.agent_core">
+    <configuration name="adk_assistant" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="football-data-client" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/ai_agent" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/ai_agent/adk_assistant.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="agent_core" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="football-data-client" />
       <option name="ENV_FILES" value="" />
@@ -256,30 +284,6 @@
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/ai_agent/agent_core.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="fix_l1_dates" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="football-data-client" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/ai_agent/fix" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/ai_agent/fix/fix_l1_dates.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -363,17 +367,17 @@
     <recent_temporary>
       <list>
         <item itemvalue="Python.agent_core" />
+        <item itemvalue="Python.adk_assistant" />
         <item itemvalue="Python.update_db_schema" />
         <item itemvalue="Python.step1_match_stats_from_livesport" />
         <item itemvalue="Python.step0_harvest_links" />
-        <item itemvalue="Python.fix_l1_dates" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
+        <option value="bundled-python-sdk-bd0420dd69d0-f23a76ab2c22-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.8311.194" />
       </set>
     </attachedChunks>
   </component>
